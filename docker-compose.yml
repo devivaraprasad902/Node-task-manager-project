@@ -1,0 +1,10 @@
+services:
+  task-manager:
+    build: .
+    image: node-task-manager:1.0
+    container_name: node-task-manager
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: 3000
+    restart: unless-stopped
