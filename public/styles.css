@@ -1,0 +1,45 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; padding: 48px 18px;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, sans-serif;
+  color: #172033; background: linear-gradient(135deg, #eef2ff, #f8fafc 55%, #e0f2fe);
+}
+.container {
+  max-width: 720px; margin: 0 auto; padding: 38px;
+  background: white; border: 1px solid #e5eaf2; border-radius: 22px;
+  box-shadow: 0 24px 70px rgba(31, 45, 75, .10);
+}
+.eyebrow { color: #5266d5; font-size: 12px; font-weight: 800; letter-spacing: .14em; }
+h1 { margin: 8px 0; font-size: clamp(32px, 6vw, 46px); }
+.subtitle { margin: 0 0 28px; color: #667085; }
+form { display: flex; gap: 10px; }
+input {
+  min-width: 0; flex: 1; padding: 14px 16px; border: 1px solid #d8deea;
+  border-radius: 11px; font: inherit; outline: none;
+}
+input:focus { border-color: #5969dc; box-shadow: 0 0 0 3px #5969dc22; }
+button {
+  border: 0; border-radius: 11px; padding: 0 20px; color: white;
+  background: #4f5fd1; font: inherit; font-weight: 700; cursor: pointer;
+}
+button:hover { background: #3f4db8; }
+.summary { display: flex; justify-content: space-between; gap: 12px; margin: 26px 0 12px; color: #667085; font-size: 13px; }
+.status { color: #16804a; }
+.status i { display: inline-block; width: 7px; height: 7px; margin-right: 5px; border-radius: 50%; background: #22c55e; }
+ul { list-style: none; padding: 0; margin: 0; }
+li {
+  display: flex; align-items: center; gap: 12px; padding: 15px 2px;
+  border-bottom: 1px solid #edf0f5;
+}
+li span { flex: 1; overflow-wrap: anywhere; }
+li.done span { color: #98a2b3; text-decoration: line-through; }
+li input { flex: none; width: 18px; height: 18px; accent-color: #4f5fd1; }
+li button { padding: 7px 10px; color: #b42318; background: #fff1f0; font-size: 12px; }
+li button:hover { background: #ffe1df; }
+.empty { color: #98a2b3; text-align: center; padding: 28px 0; }
+footer { margin-top: 30px; color: #98a2b3; font-size: 12px; text-align: center; }
+@media (max-width: 520px) {
+  .container { padding: 25px 18px; }
+  form { flex-direction: column; }
+  button { min-height: 46px; }
+}
