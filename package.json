@@ -1,0 +1,13 @@
+{
+  "name": "node-task-manager",
+  "version": "1.0.0",
+  "description": "A beginner-friendly Node.js task manager for Docker and Kubernetes practice",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
