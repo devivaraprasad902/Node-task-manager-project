@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevOps Task Manager</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">NODE.JS + DOCKER PRACTICE</p>
+      <h1>Task Manager</h1>
+      <p class="subtitle">Create tasks, track progress, and containerize this app.</p>
+    </header>
+
+    <form id="task-form">
+      <input id="task-title" type="text" placeholder="What do you need to do?" maxlength="120" required>
+      <button type="submit">Add task</button>
+    </form>
+
+    <section class="summary">
+      <span id="task-count">Loading tasks…</span>
+      <span class="status"><i></i> API connected</span>
+    </section>
+
+    <ul id="task-list" aria-live="polite"></ul>
+    <footer>Practice project · Node.js · Express · Docker</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
